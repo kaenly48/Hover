@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #4d4b48;
+  padding: 40px 15px;
+  font-family: 'DM Sans', sans-serif;
+}
+.ana-qutu {
+  max-width: 500px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 3px solid #111;
+  padding: 20px;
+}
+h1 {
+  font-family: 'Iceberg', sans-serif;
+  font-size: 30px;
+  color: #111;
+}
+.yemek {
+  padding: 12px 6px;
+}
+.yemek:hover {
+  background: #000000;
+  color: #ffffff;
+}
+.ad {
+  font-family: 'Odibee Sans', sans-serif;
+  font-size: 20px;
+  display: block;
+}
+.detal {
+  font-family: 'Iceberg', sans-serif;
+  font-size: 14px;
+  color: #fffdf7;
+}
+.yemek:hover .detal {
+  color: #ecb100;
+}
+.iceberg-regular {
+  font-family: "Iceberg", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.odibee-sans-regular {
+  font-family: "Odibee Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
